@@ -21,3 +21,5 @@ class User2{
 let xt: User2 | User ;
 
 let person : typeof xt; 
+
+console.log("HEEEE");
