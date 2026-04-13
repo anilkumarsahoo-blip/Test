@@ -23,3 +23,5 @@ let xt: User2 | User ;
 let person : typeof xt; 
 
 console.log("HEEEE");
+
+console.log("Knee");
